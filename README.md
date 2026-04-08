@@ -8,9 +8,9 @@ This project models student gameplay behaviour using SQLite and Python.
 - Motivation score calculation
 
 ## Files
-- 24180624.ipynb → Python + SQL implementation
-- 24180624.db → SQLite database
-- 24180624.docx → Full report
+- game-motivation-database.ipynb → Python + SQL implementation
+- game-motivation-database.db → SQLite database
+- game-motivation-database.docx → Full report
 
 ## Technologies
 - Python
